@@ -1,0 +1,14 @@
+/* Estilos generales del Sistema Académico */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    text-align: center;
+    color: #2E75B6;
+    padding: 20px;
+}
